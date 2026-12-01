@@ -1,0 +1,43 @@
+/* html content */
+
+
+button {
+    font-weight: bold !important;
+}
+
+input {
+    width: 25rem;
+    background: rgb(70, 44, 44);
+    border: none;
+    color: white;
+    padding: 4px;
+    border-radius: 10px;
+}
+
+
+input::placeholder {
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+input:focus {
+    outline: none;
+}
+
+.food {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 2rem;
+}
+
+
+/* from the js image */
+.img {
+    width: 220px;
+    border-radius: 10px;
+    border: 2px solid yellow;
+}
